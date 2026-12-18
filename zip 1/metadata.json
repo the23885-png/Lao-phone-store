@@ -1,0 +1,6 @@
+{
+  "name": "LAO PHONE STORE",
+  "description": "ຮ້ານຂາຍໂທລະສັບມືຖືໃໝ່ 100% ອັນດັບ 1 ໃນລາວ — Modern Lao smartphone e-commerce storefront with LAK pricing, brand filtering, live search, product specifications, shopping cart, and checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
